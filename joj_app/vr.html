@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <script src="https://aframe.io/releases/1.4.0/aframe.min.js"></script>
+  </head>
+  <body>
+    <a-scene>
+
+      <!-- Image 1 -->
+      <a-sky id="sky" src="https://cdn.aframe.io/360-image-gallery-boilerplate/img/sechelt.jpg"></a-sky>
+
+      <!-- Bouton 1 -->
+      <a-text value="Stade"
+              position="-2 1.5 -3"
+              color="yellow"
+              onclick="document.querySelector('#sky').setAttribute('src', 'https://cdn.aframe.io/360-image-gallery-boilerplate/img/sechelt.jpg')">
+      </a-text>
+
+      <!-- Bouton 2 -->
+      <a-text value="Village"
+              position="2 1.5 -3"
+              color="orange"
+              onclick="document.querySelector('#sky').setAttribute('src', 'https://cdn.aframe.io/360-image-gallery-boilerplate/img/yavapai.jpg')">
+      </a-text>
+
+    </a-scene>
+  </body>
+</html>
